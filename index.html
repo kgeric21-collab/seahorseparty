@@ -1,0 +1,239 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Seahorse Party</title>
+
+    <style>
+        html {
+            scroll-behavior: smooth;
+        }
+
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+            color: white;
+            overflow-x: hidden;
+            background: radial-gradient(circle at top, #003f7f, #001a33 80%);
+        }
+
+        /* Light rays effect */
+        body::before {
+            content: "";
+            position: fixed;
+            width: 200%;
+            height: 200%;
+            background: repeating-linear-gradient(
+                120deg,
+                rgba(255,255,255,0.05) 0px,
+                rgba(255,255,255,0.05) 2px,
+                transparent 2px,
+                transparent 40px
+            );
+            animation: drift 20s linear infinite;
+            z-index: 0;
+        }
+
+        @keyframes drift {
+            from { transform: translateY(0); }
+            to { transform: translateY(-200px); }
+        }
+
+        header {
+            text-align: center;
+            padding: 50px;
+            background: rgba(0, 0, 50, 0.6);
+            backdrop-filter: blur(10px);
+            position: relative;
+            z-index: 1;
+        }
+
+        h1 {
+            font-size: 3em;
+            text-shadow: 0 0 15px #7FDBFF;
+        }
+
+        nav {
+            position: sticky;
+            top: 0;
+            background: rgba(0, 20, 60, 0.7);
+            backdrop-filter: blur(8px);
+            padding: 15px;
+            text-align: center;
+            z-index: 2;
+        }
+
+        nav a {
+            color: #7FDBFF;
+            margin: 0 12px;
+            text-decoration: none;
+            font-weight: bold;
+            transition: 0.3s;
+        }
+
+        nav a:hover {
+            color: #ffffff;
+            text-shadow: 0 0 10px #7FDBFF;
+        }
+
+        section {
+            padding: 60px;
+            position: relative;
+            z-index: 1;
+        }
+
+        h2 {
+            color: #7FDBFF;
+            text-shadow: 0 0 10px #7FDBFF;
+        }
+
+        p {
+            font-size: 19px;
+            line-height: 1.7;
+        }
+
+       
+
+        /* Bubbles */
+        .bubble {
+            position: fixed;
+            bottom: -50px;
+            border-radius: 50%;
+            background: rgba(255,255,255,0.4);
+            animation: rise linear infinite;
+            z-index: 0;
+        }
+
+        @keyframes rise {
+            0% {
+                transform: translateY(0);
+                opacity: 0.6;
+            }
+            100% {
+                transform: translateY(-120vh);
+                opacity: 0;
+            }
+        }
+.title-container {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 20px;
+}
+
+.logo {
+    width: 150px;   
+    height: auto;
+    filter: drop-shadow(0 0 10px #7FDBFF);
+}
+
+.left {
+    transform: rotate(10deg) 
+}
+
+.right {
+    transform: rotate(-10deg) scaleX(-1);
+}
+    </style>
+
+</head>
+
+<body>
+
+<header>
+    <div class="title-container">
+        <img src="Seahorse-PNG-Photo-Image.png" class="logo left">
+        <h1>Seahorse Party</h1>
+        <img src="Seahorse-PNG-Photo-Image.png" class="logo right">
+    </div>
+    <p>"Seahorse see win"</p>
+</header>
+
+<nav>
+    <a href="#economy">Economy</a>
+    <a href="#healthcare">Healthcare</a>
+    <a href="#foreign">Foreign Affairs</a>
+    <a href="#energy">Energy</a>
+    <a href="#environment">Environment</a>
+    <a href="#immigration">Immigration</a>
+</nav>
+
+<section id="economy">
+    <h2>The Economy</h2>
+    <p>Our party is dedicated to curbing the effects of rising costs in America through several different economic policy initiatives.
+
+Taxing the Rich
+
+Our party believes in the ability for every American to afford living in the United States. We believe this begins with targeting taxes at the wealthiest of citizens. Receiving more money from the most fortunate individuals not only helps in paying for governmental programs targeted at solving long-term issues, but it also protects the lower and middle-class from excessive taxing. However, we understand that a balance must be struck as to not reduce business investment in our country. That is why we plan to use a precise mathematical approach curated by the country’s leading economic experts to develop a new tax bracket structure.
+
+Regulating Public Assistance
+
+To further scrutinize the system, we plan to propose reform legislation to how several public assistance programs are handled. We believe that while many Americans benefit from such programs, some are taking advantage of the system, leaving less money in the pockets of hard-working individuals. These new reforms will put heavier requirements on who qualifies for financial assistance.
+
+Housing Affordability
+
+With new funds, we are able to support programs that are dedicated to making housing affordible for all Americans. We plan to collaborate with non-profits, such as Habitat for Humanity, to build more homes, consequently reducing rent and home prices for every citizen.
+ </p>
+</section>
+
+<section id="healthcare">
+    <h2>Healthcare</h2>
+    <p>We believe that hard-working Americans should have access to healthcare. We
+would set stricter regulations on who benefits from federal health assistance, ensuring that
+those benefits go to those who truly cannot afford healthcare despite their hard work. We
+also support more transparency in billing and hospital expenses. Americans should know
+what their money is going toward, and they should not unknowingly pay for services they do
+not receive.</p>
+</section>
+
+<section id="foreign">
+    <h2>Foreign Affairs</h2>
+    <p>War in Iran
+
+We believe that the United State’s current involvement in the Iranian conflict is unjust and must be seized immediately. War not only brings instability to our middle eastern allies such as Kuwait and Qatar, but it also has adverse domestic effects such as disturbing the oil market. Consequently, our party will make an effort to alleviate this war through diplomacy through our allies such as the United Nations and NATO.
+
+Alliances
+
+Our party supports international cooperation through organizations such as NATO and the United Nations. We believe strongly that diplomacy routed through these channels will help deter any international threats and help maintain global stability. Yet, we do not believe these alliances should be used for constant intervention, only to keep global peace.
+
+Trade
+
+Our party supports an open trade policy for most nations. To increase trade and thus develop stronger relationships with our allies, we plan to lower tariffs. As stated earlier, we support trade with our allies and other responsible nations. However, we believe those who pose a threat to the world order must be punished economically through the use of sanctions.
+</p>
+</section>
+
+<section id="energy">
+    <h2>Energy</h2>
+    <p>Our party believes that energy policy should promote both independence and long-term sustainability without harming economic stability. We support maintaining the use and trade of fossil fuels in the short term to keep costs low and markets stable, while gradually investing in renewable energy technologies. This transition will be driven by innovation and supported through targeted incentives rather than excessive regulation. We will not support sudden bans or restrictions that could disrupt businesses or raise costs for working Americans. Instead, we believe in a balanced, step-by-step approach that protects both the economy and the future of American energy.</p>
+
+</section>
+
+<section id="environment">
+    <h2>The Environment</h2>
+    <p>Our party is committed to protecting the environment while ensuring that economic growth is not unnecessarily restricted. We support reasonable regulations on major sources of pollution, particularly in agriculture and industry, to hold businesses accountable without overburdening them. At the same time, we will promote cleaner practices by offering tax incentives to companies that reduce their environmental impact. We will not support overly strict regulations that slow innovation or hurt job creation. We believe the best approach is one that encourages responsibility, rewards progress, and maintains a strong economy while addressing environmental concerns.</p>
+    
+</section>
+
+<section id="immigration">
+    <h2>Immigration</h2>
+    <p>We believe that immigration laws should be enforced, but by officers who are
+qualified and trained. However, we believe a slight cutback on the ICE operations would
+allow time for officers to receive proper training and create less public disturbance. We
+also believe that good, hard-working people should have the ability to be naturalized into
+our country. Thus, we propose a period of protections where undocumented people who
+have been living and working in the country can turn themselves in to start the pathway to
+citizenship without fear of deportation.</p>
+</section>
+
+
+
+<!-- More varied bubbles -->
+<div class="bubble" style="left:10%; width:15px; height:15px; animation-duration:8s;"></div>
+<div class="bubble" style="left:25%; width:25px; height:25px; animation-duration:12s;"></div>
+<div class="bubble" style="left:40%; width:10px; height:10px; animation-duration:6s;"></div>
+<div class="bubble" style="left:55%; width:20px; height:20px; animation-duration:10s;"></div>
+<div class="bubble" style="left:70%; width:18px; height:18px; animation-duration:9s;"></div>
+<div class="bubble" style="left:85%; width:22px; height:22px; animation-duration:11s;"></div>
+
+</body>
+</html>
